@@ -1,69 +1,15 @@
-# Vinay H R - Modern Portfolio
-
-A high-performance, minimal, and modern portfolio website built with React, Vite, and Tailwind CSS. Featuring a striking Yellow & AMOLED Black theme with full responsiveness and system theme synchronization.
-
-## ✨ Features
-
-- 🌓 **Dynamic Theming**: System-aware theme switching (System/Light/Dark) with a dedicated AMOLED black mode for OLED displays.
-- 📱 **Fully Responsive**: Mobile-first design that looks great on everything from small phones to large desktops.
-- ⚡ **Performance Optimized**: Extremely lightweight build (~73KB gzipped) with no heavy animation libraries.
-- 🎨 **Modern UI**: Clean bento-style layout, subtle glassmorphism, and high-contrast yellow accents.
-- ♿ **Accessible**: Respects `prefers-reduced-motion` and uses semantic HTML for screen readers.
-- 🚀 **SPA Navigation**: Smooth scrolling for a seamless single-page experience.
-
-## 🛠️ Tech Stack
-
-- **Framework**: [React.js](https://reactjs.org/)
-- **Build Tool**: [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Animation**: Native CSS Transitions & Intersection Observer API
-
-## 📂 Project Structure
-
-```text
-src/
-├── components/       # Reusable UI components (Hero, About, Skills, etc.)
-├── context/          # Theme context provider
-├── App.tsx           # Main application entry and layout
-├── main.tsx          # React mounting point
-└── index.css         # Global styles and Tailwind directives
-```
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js (v18.0.0 or higher)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/vinayhr01/vinayhr01.github.io
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-4. Build for production:
-   ```bash
-   npm run build
-   ```
-
-## 👤 Author
-
-**Vinay H R**
-- GitHub: [github.com/vinayhr01](https://github.com/vinayhr01)
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+Vinay H R
+Backend engineer · Bengaluru, India
+LinkedIn · Portfolio
+I build Node.js APIs, analytics pipelines and background workers at Saranyu Technologies. Most of my work powers internal tools for video streaming platforms.
+Two questions come up often in my work. How do we keep dashboards fast as the event history grows? And how do we retry a failed job without creating a duplicate order?
+Problems I’ve worked on
+Event ingestion — Built a pipeline that processed 20 million API events a day through Kafka into ClickHouse.
+Query performance — Cut query time for a month of data from 15 seconds to 3 seconds by precomputing aggregates with a ClickHouse materialized view.
+Bulk processing — Built a BullMQ workflow that uses idempotency keys and content hashes to prevent duplicate orders and recovers jobs interrupted by worker failures.
+Data migration — Optimised Python ETL jobs to load 1.5 billion records into ClickHouse in 2 days instead of 5.
+Tools I use
+Backend — JavaScript, Node.js, Express, Fastify, Python, SQL
+Data and messaging — ClickHouse, PostgreSQL, Redis, Kafka, BullMQ
+Deployment — Docker, AWS, Nginx, PM2
+I also work on applied machine learning and analytics tools, including a churn prediction pipeline and a chatbot for asking questions about ClickHouse data in plain language.
